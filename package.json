@@ -1,0 +1,55 @@
+{
+  "name": "baseline-buddy",
+  "displayName": "Baseline Buddy",
+  "description": "A VS Code extension that integrates Baseline data to help developers adopt modern web features.",
+  "publisher": "your-publisher",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Linters",
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:javascript",
+    "onLanguage:typescript",
+    "onLanguage:javascriptreact",
+    "onLanguage:typescriptreact",
+    "onLanguage:css",
+    "onLanguage:scss",
+    "onLanguage:html",
+    "onCommand:baselineBuddy.analyzeProject"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "baselineBuddy.analyzeProject",
+        "title": "Baseline Buddy: Analyze Project"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run build",
+    "build": "tsc -p ./",
+    "watch": "tsc -w -p ./",
+    "lint": "eslint src --ext .ts",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@types/node": "^18.0.0",
+    "@types/vscode": "^1.75.0",
+    "eslint": "^8.57.1",
+    "eslint-plugin-react": "^7.37.5",
+    "globals": "^16.4.0",
+    "typescript": "^5.0.0",
+    "typescript-eslint": "^8.44.1"
+  },
+  "dependencies": {
+    "glob": "^8.0.0",
+    "vscode-languageclient": "^8.0.0",
+    "web-features": "^1.0.0"
+  }
+}

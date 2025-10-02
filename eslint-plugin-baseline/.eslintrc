@@ -1,0 +1,6 @@
+{
+  "plugins": ["baseline"],
+  "rules": {
+    "baseline/no-non-baseline-feature": ["error"]
+  }
+}
